@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Instagram integration
+- Keep Instagram access limited to one page; all account tokens and API calls must stay server-side so credentials never reach the browser.
